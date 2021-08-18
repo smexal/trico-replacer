@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap');
+
+:root {
+  --color-primary: #3D5A80;
+  --color-secondary: #EE6C4D;
+  --color-light: #E0FBFC;
+  --color-dark: #293241;
+
+  --font: 'Atkinson Hyperlegible', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  color: var(--color-dark);
+}
+* {
+  -webkit-font-smoothing: subpixel-antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 640px;
+  position: relative;
+  padding: 32px;
+  border-radius: 16px;
+  background-color: #F2F2F2;
+}
+
+h1 {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+p {
+  line-height: 24px;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+small {
+  font-size: 12px;
+}
+
+form.file-upload {
+  display: flex;
+}
+
+form.file-upload input[type="file"] {
+  width: 100%;
+  border: 1px solid white;
+  background-color: white;
+  padding: 8px;
+  font-family: var(--font);
+  border-radius: 8px;
+}
+
+form.file-upload input[type="submit"], input::-webkit-file-upload-button {
+  border: none;
+  border-radius: 8px;
+  font-family: var(--font);
+  background-color: var(--color-primary);
+  color: white;
+  font-weight: bold;
+  padding: 8px 24px;
+  margin-left: 16px;
+}
+
+.results {
+  margin-top: 16px;
+}
+
+.logo {
+  display: flex;
+  justify-content: space-around;
+  margin: 48px 0;
+}
